@@ -321,11 +321,9 @@ This work fits into the broader literature on ViT training, regularization, robu
 
 ---
 
-## 17. About Me
+## 17. Author
 
-**Satvik Pandey**, Manipal Institute of Technology, Bengaluru. I work on machine learning and computer vision projects.
-
-GitHub: [@SATVIK-PANDEY-MITB](https://github.com/SATVIK-PANDEY-MITB)
+**Satvik Pandey** · [GitHub](https://github.com/SATVIK-PANDEY-MITB)
 
 ---
 
