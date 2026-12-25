@@ -329,4 +329,4 @@ This work fits into the broader literature on ViT training, regularization, robu
 
 ## 18. License
 
-This project is distributed for academic and research use.
+This project is available under the [MIT License](LICENSE). The USPS, MNIST and CIFAR-100 datasets are not included and keep their own terms.
